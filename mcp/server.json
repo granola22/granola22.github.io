@@ -1,0 +1,21 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.granola22/company-jobs-scraper",
+  "title": "Company Jobs Scraper: Greenhouse, Lever, Ashby (Apify Actor)",
+  "description": "Open jobs at any company on Greenhouse, Lever or Ashby, salary when published. Apify, $0.002/job.",
+  "version": "0.2.0",
+  "websiteUrl": "https://apify.com/granola2/company-jobs-scraper",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com/?tools=granola2/company-jobs-scraper",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Optional: 'Bearer <your Apify API token>'. Clients that support OAuth can sign in to Apify instead. Jobs returned are billed to your Apify account at $0.002 each.",
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
